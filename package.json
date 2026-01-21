@@ -5,7 +5,7 @@
   "dependencies": {
     "bootswatch": "^4.6.0",
     "classnames": "^2.2.6",
-    "diff": "^5.0.0",
+    "diff": "^8.0.3",
     "he": "^1.2.0",
     "jshashes": "^1.0.8",
     "json-formatter-js": "^2.3.4",
